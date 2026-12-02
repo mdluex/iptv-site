@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mdluex IPTV — your IPTV on the big screen</title>
+  <meta name="description" content="A free IPTV player for Samsung, LG, Android TV, Fire TV and Windows: live TV, movies and series from your own subscription, plus the Quran and YouTube. Install it in a few steps.">
+  <meta name="theme-color" content="#d11515">
+  <link rel="canonical" href="https://iptv.mdluex.com/">
+  <!-- link previews (Facebook, WhatsApp, Telegram, LinkedIn, X/Twitter, Discord…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mdluex IPTV">
+  <meta property="og:url" content="https://iptv.mdluex.com/">
+  <meta property="og:title" content="Mdluex IPTV — your IPTV on the big screen">
+  <meta property="og:description" content="A free IPTV player for Samsung, LG, Android TV, Fire TV and Windows: live TV, movies, series, the Quran and YouTube.">
+  <meta property="og:image" content="https://iptv.mdluex.com/img/share.jpg?v=2">
+  <meta property="og:image:secure_url" content="https://iptv.mdluex.com/img/share.jpg?v=2">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mdluex IPTV on a TV: the home screen with movies">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_AR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mdluex IPTV — your IPTV on the big screen">
+  <meta name="twitter:description" content="A free IPTV player for Samsung, LG, Android TV, Fire TV and Windows: live TV, movies, series, the Quran and YouTube.">
+  <meta name="twitter:image" content="https://iptv.mdluex.com/img/share.jpg?v=2">
+  <meta name="twitter:image:alt" content="Mdluex IPTV on a TV: the home screen with movies">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    /* language, theme and TV before the page draws (no flash): saved choice, else the browser's language; light by default */
+    (function () {
+      var d = document.documentElement, lang = null, theme = null;
+      try { lang = localStorage.getItem('mdx-lang'); theme = localStorage.getItem('mdx-theme'); } catch (e) {}
+      if (!lang) lang = /^ar/i.test(navigator.language || '') ? 'ar' : 'en';
+      d.lang = lang; d.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      d.setAttribute('data-theme', theme === 'dark' ? 'dark' : 'light');
+      // a TV's own browser: support shows QR codes to scan with a phone
+      if (/SMART-TV|SmartTV|Tizen|Web0S|webOS|NetCast|BRAVIA|HbbTV|Viera|AFT[A-Z]|Android TV|GoogleTV|CrKey|AppleTV/i.test(navigator.userAgent || '')) d.className += ' tv';
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#install" data-t="skip">Skip to install</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#top" aria-label="Mdluex IPTV">
+        <img class="logo on-light" src="img/logo.svg" alt="" width="30" height="45">
+        <img class="logo on-dark" src="img/logo-light.svg" alt="" width="30" height="45">
+        <span>MDLUEX IPTV</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#install" data-t="nav.install">Install</a>
+        <a href="#new" data-t="nav.new">What's new</a>
+        <a href="#download" data-t="nav.download">Download</a>
+        <a href="#server" data-t="nav.server">Server</a>
+        <a href="#support" data-t="nav.support">Support</a>
+      </nav>
+      <div class="tools">
+        <button class="pill" id="langBtn" type="button" lang="ar" data-t="lang.other">العربية</button>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch light / dark" data-t-aria="theme.label">
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- hero: the product on a TV, one action -->
+    <section class="wrap hero">
+      <div class="hero-text">
+        <h1><span data-t="hero.t1">Your IPTV.</span><br><em data-t="hero.t2">On the big screen.</em></h1>
+        <p class="lead" data-t="hero.p">Live TV, movies and series from the subscription you already have — plus the Quran with recitation and your YouTube channels. Free, no ads, nothing to sign up for.</p>
+        <div class="actions">
+          <a class="btn primary" href="#install" data-t="hero.cta">Choose your device</a>
+          <a class="text-link" href="#download" data-t="nav.download">Download</a>
+        </div>
+        <div class="code-box">
+          <span class="code-lab"><span data-t="hero.code1">Fire TV or Android TV? Open</span> <strong>Downloader</strong> <span data-t="hero.code2">and type</span></span>
+          <button class="big-code" type="button" data-copy="2805086" aria-label="Copy 2805086" dir="ltr">2805086</button>
+        </div>
+      </div>
+      <figure class="hero-tv">
+        <div class="tv-bezel"><img src="img/shots/home.jpg" alt="The Mdluex IPTV home screen on a TV: a featured title, Continue watching and rows of channels, movies and series" width="1600" height="900" data-t-alt="hero.alt"></div>
+        <div class="tv-neck"></div><div class="tv-foot"></div>
+        <figcaption data-t="hero.cap">The home screen, photographed on a Samsung TV.</figcaption>
+      </figure>
+    </section>
+
+    <!-- only a player -->
+    <section class="wrap" id="disclaimer" aria-labelledby="honestT">
+      <div class="honest">
+        <h2 id="honestT" data-t="honest.t">Only a player</h2>
+        <p data-t="honest.p">Mdluex IPTV comes with no channels, movies or series, and does not provide hacked, pirated or any illegal content. You sign in with an IPTV subscription you already have the right to watch. Any misuse is not the responsibility of the app or its author.</p>
+      </div>
+    </section>
+
+    <!-- install: devices like a programme guide; the chosen one's steps underneath -->
+    <section class="band" id="install" aria-labelledby="installT">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="installT" data-t="install.t">Pick your screen</h2>
+          <p data-t="install.p">Do it once; updates come by themselves.</p>
+        </div>
+        <div class="devices" role="tablist" aria-label="Your device" id="devices"></div>
+        <div class="steps-panel" role="tabpanel" id="stepsPanel" aria-live="polite">
+          <h3 id="stepsT"></h3>
+          <ol class="steps" id="steps"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- what's new -->
+    <section class="wrap" id="new" aria-labelledby="newT">
+      <div class="sec-head">
+        <h2 id="newT"><span data-t="new.t">New in</span> <span dir="ltr">1.6.5</span></h2>
+        <a class="text-link" id="notesLink" href="https://github.com/mdluex/mdluex-iptv/releases/latest" target="_blank" rel="noopener" data-t="new.notes">Full release notes on GitHub</a>
+      </div>
+      <ul class="news">
+        <li><strong data-t="new.1.t">Live TV finds the right stream type.</strong> <span data-t="new.1.p">When a channel won't start, the app tries TS or HLS by itself and keeps what works for your server.</span></li>
+        <li><strong data-t="new.2.t">Gentler on servers.</strong> <span data-t="new.2.p">Fewer requests at once, so providers with flood protection don't block you, and clearer messages when a server has a problem.</span></li>
+        <li><strong data-t="new.3.t">Hide 18+ content.</strong> <span data-t="new.3.p">One setting takes adult categories and titles out of every list; otherwise 18+ titles show a family warning.</span></li>
+        <li><strong data-t="new.4.t">Your own category order.</strong> <span data-t="new.4.p">Move any category up, down, to the top or bottom.</span></li>
+        <li><strong data-t="new.5.t">Back to where you were.</strong> <span data-t="new.5.p">Leaving a movie or series lands on the same poster, not the top of the list.</span></li>
+        <li><strong data-t="new.6.t">YouTube without the waiting.</strong> <span data-t="new.6.p">Channel lists show at once after a restart, Skip is visible during ads, and the video carries on after them.</span></li>
+      </ul>
+    </section>
+
+    <!-- the real screens -->
+    <section class="wrap inside" id="inside" aria-labelledby="insideT">
+      <h2 id="insideT" data-t="inside.t">Made for the sofa, not the browser</h2>
+      <div class="feature">
+        <img src="img/shots/live-tv.jpg" alt="Live TV: the channel list beside a live preview, with what is on now and next" width="1600" height="900" loading="lazy" data-t-alt="f1.alt">
+        <div><h3 data-t="f1.t">Live TV with what's on now</h3><p data-t="f1.p">Channels by category beside a live preview, the programme now and next, favourites, and channel up and down while you watch.</p></div>
+      </div>
+      <div class="feature flip">
+        <img src="img/shots/movie-details.jpg" alt="A movie page with its poster, plot, rating and Play and Trailer buttons" width="1600" height="900" loading="lazy" data-t-alt="f2.alt">
+        <div><h3 data-t="f2.t">Movies and series that remember</h3><p data-t="f2.p">Posters, plots and trailers, Continue watching across the whole app, and the next episode ready when one ends.</p></div>
+      </div>
+      <div class="feature">
+        <img src="img/shots/player-options.jpg" alt="The player menu with audio tracks, subtitles, quality and picture options" width="1600" height="900" loading="lazy" data-t-alt="f3.alt">
+        <div><h3 data-t="f3.t">Audio, subtitles and quality in one menu</h3><p data-t="f3.p">Real track names, three subtitle fonts in three sizes, a quality you choose, and a stream that reconnects by itself and carries on.</p></div>
+      </div>
+      <div class="feature flip">
+        <img src="img/shots/quran-reader.jpg" alt="A page of the Quran in the King Fahd mushaf script, with the verse being recited highlighted" width="1600" height="900" loading="lazy" data-t-alt="f4.alt">
+        <div><h3 data-t="f4.t">The Quran, read along</h3><p data-t="f4.p">The King Fahd mushaf page by page, the verse and the word highlighted as the reciter reads. Needs no subscription.</p></div>
+      </div>
+      <p class="also" data-t="inside.also">Also: YouTube channels you add yourself, Arabic and English throughout, a parental PIN for adult categories, and a sleep timer.</p>
+    </section>
+
+    <!-- download -->
+    <section class="wrap" id="download" aria-labelledby="dlT">
+      <h2 id="dlT" data-t="dl.t">Download</h2>
+      <p class="muted" id="relInfo" data-t="dl.loading">Always the newest release, straight from GitHub.</p>
+      <div class="files" id="downloads"></div>
+    </section>
+
+    <!-- server -->
+    <section class="inverse" id="server" aria-labelledby="srvT">
+      <div class="wrap server">
+        <div class="server-text">
+          <h2 id="srvT" data-t="srv.t">Your own films? Run your own server.</h2>
+          <p data-t="srv.p">Mdluex IPTV Server turns the movies and series on your PC into a library every TV at home can play — posters and plots filled in for you.</p>
+          <div class="actions">
+            <a class="btn primary" id="srvDl" href="https://github.com/mdluex/mdluex-iptv/releases/latest" data-t="srv.dl">Download for Windows</a>
+            <a class="text-link" href="https://github.com/mdluex/mdluex-iptv/blob/main/server/README.md" target="_blank" rel="noopener" data-t="srv.guide">Setup guide</a>
+          </div>
+        </div>
+        <ul class="server-list">
+          <li><strong data-t="srv.1.t">Finds itself on your network</strong> — <span data-t="srv.1.p">TVs connect without typing an address.</span></li>
+          <li><strong data-t="srv.2.t">Sorts mixed folders</strong> — <span data-t="srv.2.p">movies and episodes in one folder end up in the right place.</span></li>
+          <li><strong data-t="srv.3.t">Works with other players</strong> — <span data-t="srv.3.p">standard Xtream Codes API and M3U.</span></li>
+          <li><strong data-t="srv.4.t">Bridges Stalker portals</strong> — <span data-t="srv.4.p">so Samsung and LG can use a MAC portal.</span></li>
+          <li><strong data-t="srv.5.t">Free for personal use</strong> — <span data-t="srv.5.p">FFmpeg included.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- support: buttons; on a TV's browser, QR codes -->
+    <section class="wrap" id="support" aria-labelledby="supT">
+      <div class="support">
+        <div class="support-text">
+          <h2 id="supT" data-t="sup.t">Keep it free</h2>
+          <p data-t="sup.p">The app has no ads and costs nothing. If it earned a place on your TV, you can help keep it going.</p>
+          <p class="muted tv-only" data-t="sup.scan">On your TV? Scan a code with your phone's camera.</p>
+        </div>
+        <div class="support-btns">
+          <a class="btn primary stack" href="https://patreon.com/mdluex" target="_blank" rel="noopener"><span data-t="sup.pat">Support on Patreon</span><small data-t="sup.pat.s">Monthly, any amount</small></a>
+          <a class="btn ink stack" href="https://ipn.eg/S/mdluex/instapay/0lbsYt" target="_blank" rel="noopener"><span data-t="sup.ip">Support on InstaPay →</span><small dir="ltr">mdluex@instapay</small></a>
+        </div>
+        <div class="support-qr">
+          <figure><img src="img/qr-patreon.svg" alt="QR code for patreon.com/mdluex" width="180" height="180"><figcaption>Patreon</figcaption></figure>
+          <figure><img src="img/qr-instapay.svg" alt="QR code for InstaPay, mdluex@instapay" width="180" height="180"><figcaption dir="ltr">InstaPay · mdluex@instapay</figcaption></figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <span>Mdluex IPTV · <a href="https://www.youtube.com/@Mdlu3x" title="Mdluex Industries on YouTube">Mdluex Industries</a></span>
+      <span class="footer-links"><a href="mailto:hello@mdluex.com">hello@mdluex.com</a><a href="https://www.mdluex.com">www.mdluex.com</a><a href="https://github.com/mdluex/mdluex-iptv">GitHub</a></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
